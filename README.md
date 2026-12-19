@@ -12,7 +12,7 @@ A fully deobfuscated, IntelliJ-ready, runnable open sourced version of the Prest
 </p>
 
 Cracked by Skid Solutions.
-Join the Discord: https://discord.gg/skidsolutions
+Join the Discord: https://discord.gg/skid-solutions/
 
 ## Why?
 zPrestige couldnt give a fuck it seems about his client. AI slop all over, no time nor thought it seems goes into testing if things actually work. banned in 2 games with the most popular CAS config on mcpvp with countless modules flagging grim on actest.
